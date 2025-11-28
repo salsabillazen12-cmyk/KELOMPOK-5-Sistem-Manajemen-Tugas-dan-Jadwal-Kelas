@@ -1,4 +1,4 @@
-package com.example.astrantia;
+package com.example.astrantia.model;
 
 public class Schedule {
     private String id;

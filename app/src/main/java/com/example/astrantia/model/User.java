@@ -1,4 +1,4 @@
-package com.example.astrantia;
+package com.example.astrantia.model;
 
 public class User {
     private String uid;

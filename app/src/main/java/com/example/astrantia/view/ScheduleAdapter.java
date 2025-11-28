@@ -1,4 +1,4 @@
-package com.example.astrantia;
+package com.example.astrantia.view;
 
 import android.app.AlertDialog;
 import android.content.Context;
@@ -12,6 +12,8 @@ import android.widget.Toast;
 import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 
+import com.example.astrantia.R;
+import com.example.astrantia.model.Schedule;
 import com.google.firebase.database.DatabaseReference;
 import com.google.firebase.database.FirebaseDatabase;
 

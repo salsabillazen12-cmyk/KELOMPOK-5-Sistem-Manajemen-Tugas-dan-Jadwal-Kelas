@@ -1,4 +1,4 @@
-package com.example.astrantia;
+package com.example.astrantia.controller.activity;
 
 import android.content.Intent;
 import android.os.Bundle;
@@ -9,6 +9,8 @@ import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 
+import com.example.astrantia.R;
+import com.example.astrantia.model.User;
 import com.google.firebase.auth.FirebaseAuth;
 // IMPORT BARU UNTUK REALTIME DATABASE
 import com.google.firebase.database.DatabaseReference;

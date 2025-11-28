@@ -1,4 +1,4 @@
-package com.example.astrantia;
+package com.example.astrantia.view;
 
 import android.view.LayoutInflater;
 import android.view.View;
@@ -6,6 +6,10 @@ import android.view.ViewGroup;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
+
+import com.example.astrantia.R;
+import com.example.astrantia.model.Schedule;
+
 import java.util.List;
 
 public class HomeScheduleAdapter extends RecyclerView.Adapter<HomeScheduleAdapter.ViewHolder> {

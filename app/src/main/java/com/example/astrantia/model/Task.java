@@ -1,4 +1,4 @@
-package com.example.astrantia;
+package com.example.astrantia.model;
 
 public class Task {
     private String id;

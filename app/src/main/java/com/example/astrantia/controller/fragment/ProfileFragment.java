@@ -1,4 +1,4 @@
-package com.example.astrantia;
+package com.example.astrantia.controller.fragment;
 
 import android.content.Intent;
 import android.os.Bundle;
@@ -12,6 +12,10 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
 
+import com.example.astrantia.R;
+import com.example.astrantia.model.Task;
+import com.example.astrantia.controller.activity.EditProfileActivity;
+import com.example.astrantia.controller.activity.LoginActivity;
 import com.google.firebase.auth.FirebaseAuth;
 import com.google.firebase.database.DataSnapshot;
 import com.google.firebase.database.DatabaseError;

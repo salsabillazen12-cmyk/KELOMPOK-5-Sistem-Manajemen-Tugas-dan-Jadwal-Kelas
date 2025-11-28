@@ -1,4 +1,4 @@
-package com.example.astrantia;
+package com.example.astrantia.controller.activity;
 
 import android.content.Intent;
 import android.os.Bundle;
@@ -6,6 +6,11 @@ import android.os.Bundle;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.fragment.app.Fragment;
 
+import com.example.astrantia.controller.fragment.HomeFragment;
+import com.example.astrantia.controller.fragment.ProfileFragment;
+import com.example.astrantia.R;
+import com.example.astrantia.controller.fragment.ScheduleFragment;
+import com.example.astrantia.controller.fragment.TaskFragment;
 import com.google.android.material.bottomnavigation.BottomNavigationView;
 import com.google.firebase.auth.FirebaseAuth;
 
